@@ -1,0 +1,23 @@
+CAESAR CIPHER – SAMPLE TEST RESULTS
+
+Test 1: Basic encryption
+Input message: HELLO
+Shift value: 3
+Expected encrypted result: KHOOR
+
+Test 2: Basic decryption
+Input message: KHOOR
+Shift value: 3
+Expected decrypted result: HELLO
+
+Test 3: Mixed case and spaces
+Input message: Hello World
+Shift value: 3
+Expected encrypted result: Khoor Zruog
+
+Test 4: Punctuation and numbers
+Input message: Meet me at 5!
+Shift value: 2
+Expected encrypted result: Oggv og cv 5!
+
+Note: Run `python -m unittest -v test_cases.py` to execute the automated tests.
